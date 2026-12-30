@@ -3,146 +3,160 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#180f19">
 <title>For My Biny 🌎🦋</title>
-<meta name="theme-color" content="#170e18">
 <style>
-:root{--bg:#170e18;--rose:#d9a9bd;--cream:#f7e9ed;--muted:#c6aeb9;--gold:#d9b77b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at top,#3a2032 0,#170e18 55%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.7}
-button,input{font:inherit}.wrap{max-width:900px;margin:auto;padding:24px}
-#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--rose),var(--gold));z-index:50;transition:width .12s linear}
-#lock{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px}
-.panel{width:min(100%,480px);padding:42px 28px;border:1px solid #70485e;border-radius:24px;background:#211520d9;box-shadow:0 20px 70px #0006}
-.kicker{letter-spacing:4px;font:11px Arial,sans-serif;color:var(--rose);text-transform:uppercase}
-h1{font-size:clamp(38px,8vw,64px);font-weight:normal;line-height:1.1;margin:18px 0}
-h2{font-size:clamp(28px,6vw,42px);font-weight:normal;color:#f3d9e4}
-.subtitle{color:var(--muted);max-width:600px;margin:0 auto 24px}
-.pass-box{position:relative;margin:10px 0}
-input{width:100%;padding:14px 54px 14px 16px;border-radius:12px;border:1px solid #70485e;background:#120b13;color:white;text-align:center;letter-spacing:2px}
-.toggle-pass{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:transparent;color:var(--rose);padding:6px 10px;border-radius:10px;font:12px Arial;font-weight:normal}
-.unlock-btn{border:0;border-radius:30px;padding:13px 24px;background:linear-gradient(135deg,#d9a9bd,#d9b77b);color:#281521;cursor:pointer;font-weight:bold;width:100%}
-#error{color:#f4a9bb;min-height:24px;font:13px Arial;margin-top:10px}
-#site{display:none}.hero{text-align:center;padding:85px 15px 65px}.hero h1{font-style:italic}.hero .subtitle{font-size:18px}
-nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0 55px}
-nav a{color:var(--rose);text-decoration:none;border:1px solid #654357;border-radius:22px;padding:7px 13px;font:12px Arial}
-section{padding:38px 0;border-top:1px solid #553548}
-.card{background:#241722;border:1px solid #57384b;border-radius:18px;padding:25px;margin:16px 0}
-.quote{font-size:22px;font-style:italic;color:#f1d9e3}
-.small{font:13px Arial;color:var(--muted);letter-spacing:1px}
-.timeline{border-left:1px solid var(--rose);padding-left:22px;margin-left:8px}
-.timeline .card{position:relative}.timeline .card:before{content:"♡";position:absolute;left:-34px;top:20px;color:var(--rose)}
-.final{text-align:center;padding:65px 15px 85px}.heart{font-size:30px;color:#d9a9bd;animation:pulse 1.8s infinite}
-footer{text-align:center;color:#8d7182;font:12px Arial;padding:25px}
-@keyframes pulse{50%{transform:scale(1.18)}}.fade{animation:fade 1.2s ease}@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
-@media(max-width:600px){.wrap{padding:18px}.panel{padding:32px 20px}.hero{padding-top:60px}}
+:root{--bg:#160e18;--panel:#251927;--panel2:#2d1d2d;--rose:#dca9c2;--cream:#f0d8c4;--text:#f7eaf0;--soft:#d9c2ce;--line:#68465d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#382238 0%,var(--bg) 52%);color:var(--text);font:17px/1.8 Georgia,'Times New Roman',serif}
+main{max-width:850px;margin:auto;padding:22px}
+.gate{min-height:100vh;display:grid;place-items:center;padding:20px}
+.panel,.card{background:rgba(40,27,42,.92);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 12px 35px #0003}
+.panel{max-width:490px;width:100%;text-align:center;padding:42px 28px}
+.k,.tag,.muted{font:11px/1.6 Arial,sans-serif;letter-spacing:2px;color:var(--rose)}
+.k,.tag{text-transform:uppercase}
+h1{font-size:clamp(38px,8vw,66px);font-weight:normal;font-style:italic;line-height:1.1;margin:20px 0}
+h2{font-size:clamp(27px,6vw,41px);font-weight:normal;color:var(--cream);line-height:1.25}
+p{color:var(--soft)}
+.quote{font-size:clamp(20px,4vw,25px);font-style:italic;color:#f5dbe7;line-height:1.6}
+input{width:100%;padding:15px;background:#160e17;color:white;border:1px solid #80576e;border-radius:12px;text-align:center;margin:14px 0;font-size:17px}
+button,.button{display:inline-block;padding:13px 24px;border:0;border-radius:25px;background:linear-gradient(120deg,var(--rose),var(--cream));color:#291b28;font-weight:bold;text-decoration:none;cursor:pointer}
+button:hover,.button:hover{filter:brightness(1.06)}
+#site{display:none}
+.hero,.ending{text-align:center;padding:65px 10px}
+.hero p{max-width:680px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:10px 0 50px}
+nav a{color:var(--rose);border:1px solid var(--line);border-radius:22px;padding:7px 13px;text-decoration:none;font:12px Arial,sans-serif}
+nav a:hover{background:#3a2639}
+section{padding:35px 0;border-top:1px solid #4c3042}
+.card{margin:16px 0}
+.tag{letter-spacing:1.6px}
+.heart{font-size:32px;color:var(--rose);margin-top:18px}
+.muted{letter-spacing:0;color:#b59cac}
+.music{text-align:center;padding:25px;background:linear-gradient(140deg,#2d1d2d,#201521);border:1px solid var(--line);border-radius:22px}
+.music p{margin:8px auto 20px;max-width:560px}
+.pt{direction:ltr;text-align:left;font-family:Georgia,'Times New Roman',serif}
+.pt p{line-height:1.9}
+.foot{text-align:center;color:#8d7182;font:11px Arial,sans-serif;padding:25px}
+.small{font:12px/1.6 Arial,sans-serif;color:#b59cac}
+#musicToggle{position:fixed;bottom:16px;left:16px;z-index:9999;display:none;padding:10px 14px;border-radius:999px;font-size:16px;box-shadow:0 8px 22px #0006}
+@media(max-width:560px){main{padding:14px}.card{padding:21px}.hero,.ending{padding:45px 5px}nav{margin-bottom:35px}}
 </style>
 </head>
 <body>
-<div id="progress"></div>
-<div id="lock">
- <div class="panel fade">
-  <div class="kicker">A little world, just for you</div>
-  <h1>For my Biny<br>🌎🦋</h1>
-  <p class="subtitle">Some moments are too precious to leave inside a chat.<br>This little world is yours, baby.</p>
-  <p class="small">OUR SECRET PASSWORD</p>
-  <div class="pass-box">
-   <input id="pass" type="password" inputmode="numeric" placeholder="Enter the password" aria-label="Password" autocomplete="off">
-   <button type="button" class="toggle-pass" id="toggleBtn" onclick="togglePassword()">Show</button>
+<audio id="bgMusic" src="song.mp3" loop preload="auto"></audio>
+<button id="musicToggle" type="button" aria-label="Toggle music">🔊</button>
+<div class="gate" id="gate">
+  <div class="panel">
+    <div class="k">A little world, just for you</div>
+    <h1>For my Biny<br>🌎🦋</h1>
+    <p>Some words deserve to be kept. Some little moments deserve a place beyond the chat.</p>
+    <div class="muted">OUR SECRET DATE</div>
+    <input id="pw" type="password" inputmode="numeric" autocomplete="off" placeholder="Our password" aria-label="Password">
+    <button onclick="unlock()">Open our little world ♡</button>
+    <p id="err" class="muted" role="status"></p>
+    <div class="muted">Made with love, by your Sakr</div>
   </div>
-  <button type="button" class="unlock-btn" onclick="unlock()">Unlock our little world ♡</button>
-  <div id="error" role="alert"></div>
-  <p class="small">Made with love, by your Sakr</p>
- </div>
 </div>
-<main id="site">
- <div class="wrap">
-  <header class="hero fade">
-   <div class="kicker">A story made of little moments</div>
-   <h1>My Biny, my favorite<br>little universe.</h1>
-   <p class="subtitle">Not a perfect story. A real one — with laughter, tenderness, distance, learning, and a thousand little things that made you matter to me.</p>
-   <div class="heart">♡</div>
-  </header>
-  <nav>
-   <a href="#story">Our story</a><a href="#little">Little moments</a><a href="#heart">Words from the heart</a><a href="#promise">What I learned</a><a href="#letter">A letter for you</a>
-  </nav>
-  <section id="story">
-   <div class="kicker">Chapter one</div><h2>Where our story began</h2>
-   <div class="card">
-    <p class="quote">September 7, 2026.</p>
-    <p>That date became the beginning of a little world I never expected to care about this much. Somewhere between messages, jokes, late nights, and all the things we slowly learned about each other, you became more than just someone I talk to.</p>
-    <p>We may be far apart, living different days in different places, but somehow you found a way to become part of my everyday thoughts.</p>
-   </div>
-  </section>
-  <section id="little">
-   <div class="kicker">The things I keep close</div><h2>Little moments. Big feelings.</h2>
-   <div class="timeline">
-    <div class="card"><p class="quote">Your playful side, and the serious heart behind it.</p><p>I love how we can tease each other one minute and talk about something that truly matters the next. You never felt like just one simple thing to me. You’re laughter and depth, softness and strength.</p></div>
-    <div class="card"><p class="quote">The way you remind me that love lives in the little things.</p><p>You taught me that affection isn’t only grand words or big promises. It’s noticing, being thoughtful, remembering, and making someone feel loved in ordinary moments — without making them ask for it every time.</p></div>
-    <div class="card"><p class="quote">Our silly names, our teasing, our tiny rituals.</p><p>All those little “baby,” “Biny,” and playful moments may look small written down. To me, they’re the details that make a connection feel like ours — familiar, warm, and alive.</p></div>
-    <div class="card"><p class="quote">The distance, and the wish to close it someday.</p><p>I imagine the simple things: being beside you, seeing your smile in person, holding you close, and not having to say goodnight through a screen. Until then, every honest little moment matters.</p></div>
-   </div>
-  </section>
-  <section id="heart">
-   <div class="kicker">The words that stayed with me</div><h2>Things my heart heard</h2>
-   <div class="card"><p class="quote">“I don’t need constant availability. I need to feel loved in the little things.”</p><p class="small">The feeling you helped me understand</p><p>That mattered to me because it showed me love isn’t about being online all the time or saying the right thing only when everything feels at risk. It’s about steady care that can be felt in the everyday.</p></div>
-   <div class="card"><p class="quote">“I never doubted your love. I want to feel it without fear.”</p><p class="small">What I wanted to understand, not just answer</p><p>I heard that love should feel safe and sincere — not like a promise made in panic, and not like something you have to keep asking me to prove.</p></div>
-   <div class="card"><p class="quote">You can be playful, vulnerable, affectionate, and still be strong.</p><p class="small">A beautiful thing you once saw in me</p><p>I kept that with me. You made me feel that being open-hearted doesn’t take away from who I am; it can be part of what makes me a better man.</p></div>
-   <p class="small">These are heartfelt recollections of the meaning behind our conversations, not a claim that every line is a word-for-word quote.</p>
-  </section>
-  <section id="promise">
-   <div class="kicker">What this story taught me</div><h2>Love is in the ordinary days</h2>
-   <div class="card"><p>When something hurts, I want to do more than explain myself or become afraid of losing you. I want to listen to what you actually felt, understand it, and let that understanding show in how I treat you.</p><p>I’m learning that care should be consistent, natural, and freely given. Not a performance for a difficult moment. Not pressure. Just the little things, done because you matter.</p></div>
-  </section>
-  <section id="letter" class="final">
-   <div class="kicker">A letter from Sakr</div><h2>To my Biny 🌎🦋</h2>
-   <p class="subtitle">I made this little place because our moments deserve somewhere to live beyond a scrolling chat. I wanted to keep the laughter, the tenderness, the lessons, and the dreams close — not to ask anything from you, but simply to say that they mean something to me.</p>
-   <p class="quote">You are a whole little universe, Biny.<br>And I’m grateful our paths crossed.</p>
-   <p>With love,<br><strong>Your Sakr ♡</strong></p>
-   <div class="heart">♡</div>
-  </section>
-  <footer>Made for Biny, with love · December 2026</footer>
- </div>
+<div id="site">
+<main>
+<header class="hero">
+  <div class="k">A story in little moments</div>
+  <h1>My Biny,<br>my favorite universe.</h1>
+  <p>Across distance, through laughter, tenderness, difficult talks, and ordinary days—you became someone whose words stayed with me.</p>
+  <div class="heart">♡</div>
+</header>
+<nav aria-label="Page sections">
+  <a href="#beginning">Our beginning</a><a href="#little">Little things</a><a href="#words">Words we kept</a><a href="#learning">What I learned</a><a href="#music">Our song</a><a href="#letter">My letter</a>
+</nav>
+<section id="beginning">
+  <div class="k">September 7, 2026</div><h2>The date our little world began</h2>
+  <div class="card">
+    <p>It started with messages. Then came the jokes, the check-ins, the late-night conversations, and all the small ways we became part of each other’s days.</p>
+    <p>We live far apart, but I found myself wanting to share the ordinary things with you: how my day went, what made me laugh, what I was thinking about—and to hear those same little pieces of your world.</p>
+  </div>
+</section>
+<section id="little">
+  <div class="k">The everyday kind of love</div><h2>Little things I remember</h2>
+  <div class="card"><div class="tag">Care, without fanfare</div><p class="quote">“Please let me know you're okay… make sure you've had your breakfast… lunch…”</p><p>Sometimes love sounded like checking that you had eaten, hoping work wasn’t too heavy, and simply wanting to know you were alright. Not a grand gesture—just care finding its way into a normal day.</p></div>
+  <div class="card"><div class="tag">A small, honest wish</div><p class="quote">“I was waiting for your friends to leave so we could talk a little alone.”</p><p>I wanted a little quiet time with you—not because we needed a special occasion, but because talking to you had become one of the parts of my day I looked forward to.</p></div>
+  <div class="card"><div class="tag">The way we say goodbye</div><p class="quote">“I loved you with all my heart.”</p><p>Even when things felt hard, the affection behind our story was real to me. This page keeps that tenderness without pretending every chapter was easy.</p></div>
+  <div class="card"><div class="tag">The dream of someday</div><p class="quote">A real hug. No screen. No distance.</p><p>I imagine the simple things: being beside you, seeing your smile in person, and holding you close. Until life gives us that moment, I’m grateful for the pieces of your world you shared with me.</p></div>
+</section>
+<section id="words">
+  <div class="k">Words that stayed with me</div><h2>Things I still hear in my heart</h2>
+  <div class="card"><div class="tag">Bina</div><p class="quote">“Thank you for all the affection you’ve always shown me, and I feel the same way about you, but feelings alone aren’t enough when things no longer feel right.”</p><p>It reminded me that feelings matter, but so do the ways we make each other feel. Love needs care, understanding, and actions that match the words.</p></div>
+  <div class="card"><div class="tag">Bina</div><p class="quote">“To me, this is goodbye.”</p><p>A painful line, but part of our real story. I don’t keep it here to make you feel guilty. I keep it because every honest chapter shaped what I learned about love, listening, and the value of a person’s feelings.</p></div>
+  <div class="card"><div class="tag">Sakr</div><p class="quote">“You know very well who you are to me.”</p><p>You were never just another conversation or an interchangeable person in my life.</p></div>
+  <p class="muted">Some lines here are remembered chat excerpts; other passages are reflections on what those moments meant. They aren’t all word-for-word quotations.</p>
+</section>
+<section id="learning">
+  <div class="k">A lesson I want to carry</div><h2>Love should be felt in the little things</h2>
+  <div class="card"><p>I learned that explaining my intentions isn’t always the same as understanding your feelings. Sometimes the most loving thing is to listen, take in what you’re saying, and let that understanding change the way I act.</p><p>I don’t want affection to appear only when I’m scared of losing someone. I want it to be natural, steady, and present in ordinary moments—without pressure, without asking you to carry the work of reminding me.</p></div>
+</section>
+<section id="music">
+  <div class="k">A song for this little world</div><h2>You Da One ♡</h2>
+  <div class="music"><p class="quote">“You Da One” — Rihanna</p><p>Our song is waiting here for you. Press play and let it accompany the little memories and the letter I made for you.</p>
+  <iframe style="border-radius:14px" src="https://open.spotify.com/embed/track/22yAw89nUHJhhGKiEQ554p?utm_source=generator&theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="You Da One by Rihanna on Spotify"></iframe>
+  <p class="small">The Spotify player appears after you enter our password. Your browser or Spotify may require you to press Play; automatic playback cannot be guaranteed.</p>
+  <a class="button" href="https://open.spotify.com/track/22yAw89nUHJhhGKiEQ554p" target="_blank" rel="noopener noreferrer">Open in Spotify ♫</a></div>
+</section>
+<section id="letter" class="ending">
+  <div class="k">A letter from Sakr</div><h2>To my Biny 🌎🦋</h2>
+  <p>I made this little place to keep a few pieces of our story somewhere other than a scrolling chat. The laughter, the sweetness, the honest words, the things that taught me something, and the dream of one day being close enough to hold you.</p>
+  <p>I’m not asking this page to answer anything or change anything. I just wanted you to know that these moments mattered to me—and that I’m grateful they happened.</p>
+  <p class="quote">You’ll always be a beautiful chapter in my heart.</p><p>With love,<br><strong>Your Sakr ♡</strong></p>
+</section>
+<section>
+  <div class="k">For the new year</div><h2 class="pt">À minha Biny 🌎🦋</h2>
+  <div class="card pt">
+    <p><strong>Àquela que amo a cada ano, como se fosse a primeira vez…</strong></p>
+    <p>À mulher que as palavras jamais conseguem descrever o lugar que ocupa no meu coração…</p>
+    <p>Estamos à beira de um novo ano, e não há desejo que habite meu coração maior do que o de ter você ao meu lado. Que seus olhos continuem sendo meu lar, sua voz, minha paz, e sua presença, o mais lindo presente que a vida pode me oferecer.</p>
+    <p>Eu te amo de um jeito que não se mede pelo número de dias, que não conhece limites impostos pela distância e que não diminui com as mudanças do tempo. Amo você como se fosse a única escolha que a vida acertou ao fazer por mim, como se tudo o que vivi até aqui tivesse sido apenas um caminho que me conduziu até você.</p>
+    <p>No início deste novo ano, quero te dizer que não desejo simplesmente muitos anos de vida; desejo muitos anos <strong>com você</strong>. Quero que o tempo passe enquanto descobrimos, um no outro, novas razões para amar. Quero que envelheçamos mantendo no coração o encanto do primeiro encontro, e que sua mão permaneça na minha, por mais que as circunstâncias da vida mudem.</p>
+    <p>Eu te amo a ponto de encontrar na sua felicidade o meu propósito, na sua tristeza uma dor que também é minha, e nos seus pequenos detalhes um universo que nunca me canso de admirar.</p>
+    <p>Você já não é apenas parte da minha vida; tornou-se o sentido que dá valor a ela, o carinho em que me refugio da dureza do mundo.</p>
+    <p>Se eu tivesse que escolher entre viver mil anos sem você ou apenas um ano ao seu lado, escolheria esse único ano em que você fosse minha companheira de vida, minha amada, minha alma gêmea e o aconchego do meu coração.</p>
+    <p><strong>Com todo o amor que existe em mim,</strong><br>Seu Sakr ♡</p>
+  </div>
+  <div class="heart">Eu te amo, minha Bina ❤️</div>
+</section>
+<div class="foot">A little page made with love · December 2026 · Sakr ♡</div>
 </main>
+</div>
 <script>
-const PASS_KEY='biny_unlocked_2026';
-const SECRET='07092026';
-
-function showSite(){
- document.getElementById('lock').style.display='none';
- document.getElementById('site').style.display='block';
- document.body.style.background='#170e18';
-}
-
-function togglePassword(){
- const input=document.getElementById('pass');
- const btn=document.getElementById('toggleBtn');
- const isHidden=input.type==='password';
- input.type=isHidden?'text':'password';
- btn.textContent=isHidden?'Hide':'Show';
-}
-
+const bgMusic=document.getElementById('bgMusic');
+const musicToggle=document.getElementById('musicToggle');
 function unlock(){
- const value=document.getElementById('pass').value.trim();
- if(value===SECRET){
-  sessionStorage.setItem(PASS_KEY,'1');
-  showSite();
- }else{
-  document.getElementById('error').textContent='Not quite, baby. Try our special date again ♡';
- }
+  const input=document.getElementById('pw');
+  if(input.value.trim()==='07092026'){
+    document.getElementById('gate').style.display='none';
+    document.getElementById('site').style.display='block';
+    document.body.style.overflow='auto';
+    if(musicToggle)musicToggle.style.display='inline-block';
+    if(bgMusic){
+      bgMusic.play().then(()=>{if(musicToggle)musicToggle.textContent='🔊';}).catch(()=>{if(musicToggle)musicToggle.textContent='🔇';});
+    }
+  }else{
+    document.getElementById('err').textContent='Not quite, my love. Try our special date again ♡';
+    input.value='';
+    input.focus();
+  }
 }
-
-document.getElementById('pass').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
-
-window.addEventListener('scroll',()=>{
- const doc=document.documentElement;
- const scrollable=doc.scrollHeight-doc.clientHeight;
- const pct=scrollable>0?(doc.scrollTop/scrollable)*100:0;
- document.getElementById('progress').style.width=pct+'%';
-});
-
-if(sessionStorage.getItem(PASS_KEY)==='1'){
- showSite();
+if(musicToggle&&bgMusic){
+  musicToggle.addEventListener('click',()=>{
+    if(bgMusic.paused){
+      bgMusic.play().catch(()=>{});
+      musicToggle.textContent='🔊';
+    }else{
+      bgMusic.pause();
+      musicToggle.textContent='🔇';
+    }
+  });
 }
+document.getElementById('pw').addEventListener('keydown',function(e){if(e.key==='Enter')unlock();});
 </script>
 </body>
 </html>
