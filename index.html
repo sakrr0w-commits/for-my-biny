@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Biny 🌎🦋</title>
+<meta name="theme-color" content="#170e18">
+<style>
+:root{--bg:#170e18;--rose:#d9a9bd;--cream:#f7e9ed;--muted:#c6aeb9;--gold:#d9b77b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#3a2032 0,#170e18 55%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.7}
+button,input{font:inherit}.wrap{max-width:900px;margin:auto;padding:24px}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--rose),var(--gold));z-index:50;transition:width .12s linear}
+#lock{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px}
+.panel{width:min(100%,480px);padding:42px 28px;border:1px solid #70485e;border-radius:24px;background:#211520d9;box-shadow:0 20px 70px #0006}
+.kicker{letter-spacing:4px;font:11px Arial,sans-serif;color:var(--rose);text-transform:uppercase}
+h1{font-size:clamp(38px,8vw,64px);font-weight:normal;line-height:1.1;margin:18px 0}
+h2{font-size:clamp(28px,6vw,42px);font-weight:normal;color:#f3d9e4}
+.subtitle{color:var(--muted);max-width:600px;margin:0 auto 24px}
+.pass-box{position:relative;margin:10px 0}
+input{width:100%;padding:14px 54px 14px 16px;border-radius:12px;border:1px solid #70485e;background:#120b13;color:white;text-align:center;letter-spacing:2px}
+.toggle-pass{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:transparent;color:var(--rose);padding:6px 10px;border-radius:10px;font:12px Arial;font-weight:normal}
+.unlock-btn{border:0;border-radius:30px;padding:13px 24px;background:linear-gradient(135deg,#d9a9bd,#d9b77b);color:#281521;cursor:pointer;font-weight:bold;width:100%}
+#error{color:#f4a9bb;min-height:24px;font:13px Arial;margin-top:10px}
+#site{display:none}.hero{text-align:center;padding:85px 15px 65px}.hero h1{font-style:italic}.hero .subtitle{font-size:18px}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0 55px}
+nav a{color:var(--rose);text-decoration:none;border:1px solid #654357;border-radius:22px;padding:7px 13px;font:12px Arial}
+section{padding:38px 0;border-top:1px solid #553548}
+.card{background:#241722;border:1px solid #57384b;border-radius:18px;padding:25px;margin:16px 0}
+.quote{font-size:22px;font-style:italic;color:#f1d9e3}
+.small{font:13px Arial;color:var(--muted);letter-spacing:1px}
+.timeline{border-left:1px solid var(--rose);padding-left:22px;margin-left:8px}
+.timeline .card{position:relative}.timeline .card:before{content:"♡";position:absolute;left:-34px;top:20px;color:var(--rose)}
+.final{text-align:center;padding:65px 15px 85px}.heart{font-size:30px;color:#d9a9bd;animation:pulse 1.8s infinite}
+footer{text-align:center;color:#8d7182;font:12px Arial;padding:25px}
+@keyframes pulse{50%{transform:scale(1.18)}}.fade{animation:fade 1.2s ease}@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+@media(max-width:600px){.wrap{padding:18px}.panel{padding:32px 20px}.hero{padding-top:60px}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="lock">
+ <div class="panel fade">
+  <div class="kicker">A little world, just for you</div>
+  <h1>For my Biny<br>🌎🦋</h1>
+  <p class="subtitle">Some moments are too precious to leave inside a chat.<br>This little world is yours, baby.</p>
+  <p class="small">OUR SECRET PASSWORD</p>
+  <div class="pass-box">
+   <input id="pass" type="password" inputmode="numeric" placeholder="Enter the password" aria-label="Password" autocomplete="off">
+   <button type="button" class="toggle-pass" id="toggleBtn" onclick="togglePassword()">Show</button>
+  </div>
+  <button type="button" class="unlock-btn" onclick="unlock()">Unlock our little world ♡</button>
+  <div id="error" role="alert"></div>
+  <p class="small">Made with love, by your Sakr</p>
+ </div>
+</div>
+<main id="site">
+ <div class="wrap">
+  <header class="hero fade">
+   <div class="kicker">A story made of little moments</div>
+   <h1>My Biny, my favorite<br>little universe.</h1>
+   <p class="subtitle">Not a perfect story. A real one — with laughter, tenderness, distance, learning, and a thousand little things that made you matter to me.</p>
+   <div class="heart">♡</div>
+  </header>
+  <nav>
+   <a href="#story">Our story</a><a href="#little">Little moments</a><a href="#heart">Words from the heart</a><a href="#promise">What I learned</a><a href="#letter">A letter for you</a>
+  </nav>
+  <section id="story">
+   <div class="kicker">Chapter one</div><h2>Where our story began</h2>
+   <div class="card">
+    <p class="quote">September 7, 2026.</p>
+    <p>That date became the beginning of a little world I never expected to care about this much. Somewhere between messages, jokes, late nights, and all the things we slowly learned about each other, you became more than just someone I talk to.</p>
+    <p>We may be far apart, living different days in different places, but somehow you found a way to become part of my everyday thoughts.</p>
+   </div>
+  </section>
+  <section id="little">
+   <div class="kicker">The things I keep close</div><h2>Little moments. Big feelings.</h2>
+   <div class="timeline">
+    <div class="card"><p class="quote">Your playful side, and the serious heart behind it.</p><p>I love how we can tease each other one minute and talk about something that truly matters the next. You never felt like just one simple thing to me. You’re laughter and depth, softness and strength.</p></div>
+    <div class="card"><p class="quote">The way you remind me that love lives in the little things.</p><p>You taught me that affection isn’t only grand words or big promises. It’s noticing, being thoughtful, remembering, and making someone feel loved in ordinary moments — without making them ask for it every time.</p></div>
+    <div class="card"><p class="quote">Our silly names, our teasing, our tiny rituals.</p><p>All those little “baby,” “Biny,” and playful moments may look small written down. To me, they’re the details that make a connection feel like ours — familiar, warm, and alive.</p></div>
+    <div class="card"><p class="quote">The distance, and the wish to close it someday.</p><p>I imagine the simple things: being beside you, seeing your smile in person, holding you close, and not having to say goodnight through a screen. Until then, every honest little moment matters.</p></div>
+   </div>
+  </section>
+  <section id="heart">
+   <div class="kicker">The words that stayed with me</div><h2>Things my heart heard</h2>
+   <div class="card"><p class="quote">“I don’t need constant availability. I need to feel loved in the little things.”</p><p class="small">The feeling you helped me understand</p><p>That mattered to me because it showed me love isn’t about being online all the time or saying the right thing only when everything feels at risk. It’s about steady care that can be felt in the everyday.</p></div>
+   <div class="card"><p class="quote">“I never doubted your love. I want to feel it without fear.”</p><p class="small">What I wanted to understand, not just answer</p><p>I heard that love should feel safe and sincere — not like a promise made in panic, and not like something you have to keep asking me to prove.</p></div>
+   <div class="card"><p class="quote">You can be playful, vulnerable, affectionate, and still be strong.</p><p class="small">A beautiful thing you once saw in me</p><p>I kept that with me. You made me feel that being open-hearted doesn’t take away from who I am; it can be part of what makes me a better man.</p></div>
+   <p class="small">These are heartfelt recollections of the meaning behind our conversations, not a claim that every line is a word-for-word quote.</p>
+  </section>
+  <section id="promise">
+   <div class="kicker">What this story taught me</div><h2>Love is in the ordinary days</h2>
+   <div class="card"><p>When something hurts, I want to do more than explain myself or become afraid of losing you. I want to listen to what you actually felt, understand it, and let that understanding show in how I treat you.</p><p>I’m learning that care should be consistent, natural, and freely given. Not a performance for a difficult moment. Not pressure. Just the little things, done because you matter.</p></div>
+  </section>
+  <section id="letter" class="final">
+   <div class="kicker">A letter from Sakr</div><h2>To my Biny 🌎🦋</h2>
+   <p class="subtitle">I made this little place because our moments deserve somewhere to live beyond a scrolling chat. I wanted to keep the laughter, the tenderness, the lessons, and the dreams close — not to ask anything from you, but simply to say that they mean something to me.</p>
+   <p class="quote">You are a whole little universe, Biny.<br>And I’m grateful our paths crossed.</p>
+   <p>With love,<br><strong>Your Sakr ♡</strong></p>
+   <div class="heart">♡</div>
+  </section>
+  <footer>Made for Biny, with love · December 2026</footer>
+ </div>
+</main>
+<script>
+const PASS_KEY='biny_unlocked_2026';
+const SECRET='07092026';
+
+function showSite(){
+ document.getElementById('lock').style.display='none';
+ document.getElementById('site').style.display='block';
+ document.body.style.background='#170e18';
+}
+
+function togglePassword(){
+ const input=document.getElementById('pass');
+ const btn=document.getElementById('toggleBtn');
+ const isHidden=input.type==='password';
+ input.type=isHidden?'text':'password';
+ btn.textContent=isHidden?'Hide':'Show';
+}
+
+function unlock(){
+ const value=document.getElementById('pass').value.trim();
+ if(value===SECRET){
+  sessionStorage.setItem(PASS_KEY,'1');
+  showSite();
+ }else{
+  document.getElementById('error').textContent='Not quite, baby. Try our special date again ♡';
+ }
+}
+
+document.getElementById('pass').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+
+window.addEventListener('scroll',()=>{
+ const doc=document.documentElement;
+ const scrollable=doc.scrollHeight-doc.clientHeight;
+ const pct=scrollable>0?(doc.scrollTop/scrollable)*100:0;
+ document.getElementById('progress').style.width=pct+'%';
+});
+
+if(sessionStorage.getItem(PASS_KEY)==='1'){
+ showSite();
+}
+</script>
+</body>
+</html>
